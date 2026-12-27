@@ -25,6 +25,7 @@ body {
     overflow-x: hidden;
 }
 
+
 /* =====================================
    HANGING PHOTO GALLERY BACKGROUND
 ===================================== */
@@ -32,21 +33,17 @@ body {
 .hanging-gallery-background {
     position: fixed;
     inset: 0;
-
     width: 100%;
     height: 100%;
-
     overflow: hidden;
     pointer-events: none;
-
     z-index: 0;
 }
 
-/* Fairy Light Strings */
+/* Fairy Lights */
 
 .fairy-string {
     position: absolute;
-
     left: 0;
     width: 100%;
     height: 35px;
@@ -56,7 +53,6 @@ body {
     align-items: center;
 
     border-bottom: 2px solid rgba(255, 240, 180, 0.8);
-
     opacity: 0.85;
 }
 
@@ -66,13 +62,11 @@ body {
 
 .bottom-string {
     bottom: 25px;
-
     transform: rotate(180deg);
 }
 
 .fairy-string span {
     font-size: 19px;
-
     animation: lightGlow 1.5s infinite alternate;
 }
 
@@ -92,48 +86,36 @@ body {
     }
 }
 
-/* Hanging Polaroid Photos */
+/* Hanging Photos */
 
 .hanging-photo {
     position: absolute;
-
     width: 125px;
     height: 155px;
-
     padding: 9px 9px 25px;
 
     background: #fffdf5;
-
     border: 1px solid #eeeeee;
-
     border-radius: 3px;
 
     box-shadow: 0 8px 18px rgba(0, 0, 0, 0.25);
 
     transform-origin: top center;
-
-    animation: photoSwing 4s ease-in-out infinite alternate;
 }
 
 .hanging-photo img {
-    display: block;
-
     width: 100%;
     height: 100%;
-
+    display: block;
     object-fit: cover;
-
-    background: #eeeeee;
 }
 
-/* Wooden Photo Clips */
+/* Photo Clips */
 
 .photo-clip {
     position: absolute;
-
     width: 19px;
     height: 28px;
-
     top: -13px;
     left: 50%;
 
@@ -147,81 +129,130 @@ body {
     );
 
     border-radius: 4px;
-
     border: 1px solid #8c5b35;
-
     z-index: 2;
 }
 
-.photo-clip::after {
-    content: "";
-
-    position: absolute;
-
-    width: 5px;
-    height: 5px;
-
-    top: 5px;
-    left: 6px;
-
-    background: #704323;
-
-    border-radius: 50%;
-}
-
-/* Photo Positions */
+/* Individual Photo Positions and Animations */
 
 .photo-one {
-    top: 100px;
-    left: 4%;
-
-    transform: rotate(-8deg);
+    top: 95px;
+    left: 5%;
+    transform: rotate(-9deg);
+    animation: swingLeft 4s ease-in-out infinite alternate;
 }
 
 .photo-two {
-    top: 120px;
+    top: 110px;
     right: 5%;
-
-    animation-delay: 0.5s;
+    transform: rotate(8deg);
+    animation: swingRight 4.5s ease-in-out infinite alternate;
 }
 
 .photo-three {
     top: 42%;
     left: 2%;
-
-    animation-delay: 1s;
+    transform: rotate(6deg);
+    animation: swingRight 5s ease-in-out infinite alternate;
 }
 
 .photo-four {
-    top: 45%;
-    right: 3%;
-
-    animation-delay: 1.5s;
+    top: 43%;
+    right: 2%;
+    transform: rotate(-7deg);
+    animation: swingLeft 4.8s ease-in-out infinite alternate;
 }
 
 .photo-five {
-    bottom: 100px;
+    bottom: 90px;
     left: 19%;
-
-    animation-delay: 0.8s;
+    transform: rotate(-6deg);
+    animation: swingLeft 4.2s ease-in-out infinite alternate;
 }
 
 .photo-six {
-    bottom: 100px;
+    bottom: 90px;
     right: 19%;
-
-    animation-delay: 1.2s;
+    transform: rotate(7deg);
+    animation: swingRight 4.6s ease-in-out infinite alternate;
 }
 
-@keyframes photoSwing {
+/* Independent Swing Animations */
+
+@keyframes swingLeft {
     from {
-        transform: rotate(-7deg);
+        transform: rotate(-10deg);
     }
 
     to {
-        transform: rotate(7deg);
+        transform: rotate(4deg);
     }
 }
+
+@keyframes swingRight {
+    from {
+        transform: rotate(10deg);
+    }
+
+    to {
+        transform: rotate(-4deg);
+    }
+}
+
+/* Mobile Gallery */
+
+@media (max-width: 480px) {
+
+    .hanging-photo {
+        width: 65px;
+        height: 85px;
+        padding: 5px 5px 15px;
+    }
+
+    .photo-one {
+        top: 55px;
+        left: 2%;
+    }
+
+    .photo-two {
+        top: 55px;
+        right: 2%;
+    }
+
+    .photo-three {
+        top: 42%;
+        left: 1%;
+    }
+
+    .photo-four {
+        top: 42%;
+        right: 1%;
+    }
+
+    .photo-five {
+        bottom: 55px;
+        left: 3%;
+    }
+
+    .photo-six {
+        bottom: 55px;
+        right: 3%;
+    }
+
+    .fairy-string span {
+        font-size: 14px;
+    }
+}
+
+/* Reduce Motion */
+
+@media (prefers-reduced-motion: reduce) {
+    .hanging-photo,
+    .fairy-string span {
+        animation: none;
+    }
+}
+
 
 /* Main Birthday Card */
 
