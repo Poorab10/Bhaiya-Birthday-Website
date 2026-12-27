@@ -1,0 +1,347 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Happy Birthday Bhaiya! 🎂</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Floating Balloons -->
+
+    <div class="floating-balloons" id="floatingBalloons"></div>
+
+    <!-- Confetti Container -->
+
+    <div id="confettiContainer"></div>
+
+    <!-- Main Birthday Cad -->
+
+    <div class="card">
+
+        <div class="cake">🎂</div>
+
+        <h1>Happy Birthday 🎉</h1>
+
+        <h2>Bhaiya ❤️</h2>
+
+        <p>
+            Wishing you a wonderful birthday filled with
+            happiness, laughter, and beautiful memories.
+        </p>
+
+        <p>
+            May all your dreams come true! ✨
+        </p>
+
+        <!-- Gift Button -->
+
+        <button id="giftButton">
+            🎁 Open Your Gift
+        </button>
+
+        <!-- Hidden Surprise -->
+
+        <div id="surprise" class="surprise">
+
+            <div class="gift">🎁</div>
+
+            <h2>Surprise! 🎉</h2>
+
+            <p>
+                You are an amazing person! ❤️
+            </p>
+
+            <p>
+                Have the best birthday ever! 🥳
+            </p>
+
+            <div class="balloons">
+                🎈 🎈 🎈 🎈 🎈
+            </div>
+
+            <!-- Music Section -->
+
+            <div class="music-section">
+
+                <h2>Birthday Music 🎵</h2>
+
+                <p>
+                    Let's celebrate with some music!
+                </p>
+
+                <button id="musicButton">
+                    🎵 Play Birthday Music
+                </button>
+
+            </div>
+
+            <!-- Birthday Candles -->
+
+            <div class="candle-section">
+
+                <h2>Make a Wish Bhaiya! 🎂</h2>
+
+                <p>
+                    Close your eyes, make a wish,
+                    and blow out the candles!
+                </p>
+
+                <div class="birthday-cake">
+
+                    <div class="candles">
+
+                        <div class="candle">
+                            <div class="flame"></div>
+                        </div>
+
+                        <div class="candle">
+                            <div class="flame"></div>
+                        </div>
+
+                        <div class="candle">
+                            <div class="flame"></div>
+                        </div>
+
+                    </div>
+
+                    <div class="cake-top"></div>
+
+                    <div class="cake-bottom"></div>
+
+                    <div class="cake-plate"></div>
+
+                </div>
+
+                <button id="blowButton">
+                    💨 Blow Candles
+                </button>
+
+                <p id="candleMessage"></p>
+
+            </div>
+
+            <!-- Memories Section -->
+
+            <div class="memories">
+
+                <h2>Our Beautiful Memories ❤️</h2>
+
+                <p>
+                    From 2023 to 2026,
+                    every moment is special! ✨
+                </p>
+
+                <!-- Timeline -->
+
+                <div class="timeline">
+
+                    <button class="year-btn active"
+                            data-year="0">
+                        2023
+                    </button>
+
+                    <button class="year-btn"
+                            data-year="1">
+                        2024
+                    </button>
+
+                    <button class="year-btn"
+                            data-year="2">
+                        2025
+                    </button>
+
+                    <button class="year-btn"
+                            data-year="3">
+                        2026
+                    </button>
+
+                </div>
+
+                <!-- Photo Slideshow -->
+
+                <div class="slideshow">
+
+                    <!-- 2023 -->
+
+                    <div class="slide active">
+
+                        <img src="Images/2023.jpg"
+                             alt="2023 Memory">
+
+                        <h3>2023 ❤️</h3>
+
+                        <p>
+                            Beautiful moments together!
+                        </p>
+
+                    </div>
+
+                    <!-- 2024 -->
+
+                    <div class="slide">
+
+                        <img src="Images/2024.jpg"
+                             alt="2024 Memory">
+
+                        <h3>2024 💖</h3>
+
+                        <p>
+                            Another year, another
+                            beautiful memory!
+                        </p>
+
+                    </div>
+
+                    <!-- 2025 -->
+
+                    <div class="slide">
+
+                        <img src="Images/2025.jpg"
+                             alt="2025 Memory">
+
+                        <h3>2025 ✨</h3>
+
+                        <p>
+                            Making more wonderful
+                            memories together!
+                        </p>
+
+                    </div>
+
+                    <!-- 2026 -->
+
+                    <div class="slide">
+
+                        <img src="Images/2026.jpg"
+                             alt="2026 Memory">
+
+                        <h3>2026 🎉</h3>
+
+                        <p>
+                            Here's to many more
+                            unforgettable moments!
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <!-- Slideshow Buttons -->
+
+                <div class="slide-buttons">
+
+                    <button id="prevButton">
+                        ❮ Previous
+                    </button>
+
+                    <button id="nextButton">
+                        Next ❯
+                    </button>
+
+                </div>
+
+                <p id="photoCounter">
+                    Memory 1 of 4
+                </p>
+
+            </div>
+
+            <!-- Secret Birthday Letter -->
+
+            <div class="letter-section">
+
+                <h2>A Secret Letter For You 💌</h2>
+
+                <p>
+                    Something special is waiting!
+                </p>
+
+                <div class="envelope" id="envelope">
+                    💌
+                </div>
+
+                <button id="letterButton">
+                    💌 Open Secret Letter
+                </button>
+
+                <div id="secretLetter" class="secret-letter">
+
+                    <h3>Dear Bhaiya ❤️</h3>
+
+                    <p id="letterText"></p>
+
+                    <p class="letter-signature">
+                        With lots of love ❤️
+                    </p>
+
+                </div>
+
+            </div>
+
+            <!-- Final Birthday Wish -->
+
+            <h2 class="final-wish">
+                Happy Birthday Bhaiya! ❤️🎂
+            </h2>
+
+            <p>
+                Thank you for all the beautiful memories.
+                Wishing you endless happiness, success,
+                good health, and many more amazing years!
+            </p>
+
+            <!-- Funny Resume Question -->
+
+            <div class="resume-question">
+
+                <h2>
+                    Ek Important Question Bhaiya 😂
+                </h2>
+
+                <p>
+                    Isko Resume ke Projects ke
+                    column mai add kar du? 
+                    ha ha jooth nhi bolunga 
+                    Chatgpt ki help li hai 
+                    lekin sirf javascript
+                    ke liye baaki ka html or css
+                    ka padh padh likha hai 😂❤️
+                </p>
+
+                <div class="answer-buttons">
+
+                    <button id="yesButton">
+                        YES 😎
+                    </button>
+
+                    <button id="noButton"
+                            type="button"
+                            tabindex="-1">
+                        NO 🙈
+                    </button>
+
+                </div>
+
+                <p id="answerMessage"
+                   aria-live="polite"></p>
+
+            </div>
+
+        </div>
+
+    </div>
+     
+    <script src="script.js"></script>
+
+</body>
+
+</html>
