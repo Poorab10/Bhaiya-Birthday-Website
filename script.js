@@ -114,7 +114,6 @@ function createBalloons() {
 }
 
 
-
 // =====================================
 // 4. PHOTO SLIDESHOW
 // =====================================
@@ -204,7 +203,6 @@ yearButtons.forEach(function (button) {
 
 // Display the first photo
 showSlide(0);
-
 
 
 // =====================================
